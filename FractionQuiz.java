@@ -30,7 +30,7 @@ public class FractionQuiz {
             }
 
             System.out.print(a + " " + symbol + " " + b + " = ");
-        input = in.nextLine();
+            input = in.nextLine();
 
             if (input.equals("quit")) {
                 System.out.println();
@@ -56,7 +56,7 @@ public class FractionQuiz {
     }
 }
 
-class Fraction {
+public class Fraction {
     private int numerator, denominator;
 
     public Fraction() {
