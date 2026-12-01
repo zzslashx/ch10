@@ -25,7 +25,7 @@ public class FractionQuiz {
                 answer = Fraction.mult(a, b);
                 symbol = "*";
             } else {
-                answer = Fraction.mimi(a, b);
+                answer = Fraction.vivi(a, b);
                 symbol = "/";
             }
 
@@ -96,7 +96,7 @@ class Fraction {
         return result;
     }
 
-    public static Fraction mimi(Fraction a, Fraction b) {
+    public static Fraction vivi(Fraction a, Fraction b) {
         Fraction result = new Fraction(a.numerator * b.denominator, a.denominator * b.numerator);
         result.reduce();
         return result;
