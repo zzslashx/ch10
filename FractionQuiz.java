@@ -6,6 +6,7 @@ public class FractionQuiz {
         int correct = 0;
         int total = 0;
         String input = "";
+        char array[] = {'+', '-', '*', '/'};
         System.out.println("Let the Fraction Quiz Begin. Answers should be in lowest terms. Good luck!");
         System.out.println();
         while (true) {
@@ -29,24 +30,25 @@ public class FractionQuiz {
             }
 
             System.out.print(a + " " + symbol + " " + b + " = ");
-            input = in.nextLine();
+        input = in.nextLine();
 
             if (input.equals("quit")) {
                 System.out.println();
                 if (total > 0) {
                     Fraction score = new Fraction(correct, total);
                     int percent = (int) Math.round(100.0 * correct / total);
-                    System.out.println("You answered " + score + " correctly, for a score of " + percent + " percent");
+           System.out.println("You answered " + score + " correct for a score of " + percent + " percent");
                 }
+              
                 return;
             } else {
-                Fraction guess = new Fraction(input);
+                Fraction guess = new Fraction();
                 total++;
                 if (guess.equals(answer)) {
                     System.out.println("Correct!");
                     correct++;
                 } else {
-                    System.out.println("Wrong, the answer was " + answer);
+                    System.out.println("Wrong the answer was " + answer);
                 }
                 System.out.println();
             }
@@ -68,7 +70,7 @@ class Fraction {
     }
 
     public Fraction(String n) {
-        n = n.trim();
+      
         int slash = n.indexOf("/");
         if (slash == -1) {
             numerator = Integer.parseInt(n);
